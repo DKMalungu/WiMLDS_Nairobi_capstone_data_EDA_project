@@ -1,0 +1,11 @@
+# Pinned to the versions installed in the project venv (Python 3.14).
+pandas==3.1.1
+numpy==2.5.4
+matplotlib==3.11.2
+ipykernel==7.4.0
+
+# Not installed yet. Add these (with pinned versions) when you reach the
+# hypothesis tests (Step 3.6) and the modeling steps (6-8) of the notebooks:
+#   scipy          statistical tests
+#   scikit-learn   preprocessing, models, evaluation
+#   seaborn        statistical charts
