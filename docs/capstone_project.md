@@ -165,9 +165,9 @@ EDA helps you to:
 **Activities**
 - Inspect shape, column types, memory use, and a sample of rows.
 - Summarise missing values, duplicates, and impossible values.
-- Univariate analysis: examine one variable at a time to understand its distribution, central tendency (mean, median, mode), spread, skewness, outliers and category frequencies.
-- Bivariate analysis: examine the relationship between two variables, typically each feature against the target, to see whether and how strongly they are associated.
-- Multivariate analysis: examine three or more variables together to uncover interactions, correlations and redundancy between features, and how combinations of features relate to the target.
+- **Univariate analysis** studies one variable at a time to understand its distribution, centre, spread and outliers, or the frequency of each category.
+- **Bivariate analysis** examines the relationship between two variables, typically a feature and the target, to see whether and how strongly they are associated.
+- **Multivariate analysis** studies three or more variables together to uncover interactions, correlations and redundancy between features, and how combinations of features relate to the target.
 - Record every finding and question in the notebook as markdown, not just plots.
 
 **Methods**
