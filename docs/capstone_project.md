@@ -382,7 +382,7 @@ Choosing an approach helps you to:
 - Baselines:
   - **Majority class:** always predict the most common class.
   - **Mean prediction:** always predict the average value.
-  - **Simple rule:** use a basic rule of thumb, such as "predict survival for every woman".
+  - **Simple rule:** use a basic rule of thumb.
 - Splitting:
   - **Hold-out split:** set aside a fixed share of the data for testing, such as 80/20.
   - **Stratified split:** keep the class proportions the same in each part, for imbalanced classes.
@@ -409,6 +409,15 @@ Choosing an approach helps you to:
 ---
 
 ## 7. Model Training and Evaluation
+
+**Model training and evaluation** is the step where you fit the candidate models to the training data, tune them, and measure how well they will perform on data they have not seen. Every candidate goes through the same preprocessing and the same validation, so the scores can be compared fairly with the baseline from Step 6. The held-out test set is used once, at the end, for the final chosen model.
+
+Training and evaluation helps you to:
+- **Compare models fairly:** use cross-validation so that each candidate is scored in the same way.
+- **Tune hyperparameters:** adjust the model's settings within cross-validation, so tuning does not leak information from the test set.
+- **Diagnose overfitting and underfitting:** compare training and validation scores to see whether the model memorises the data or is too simple.
+- **Estimate real-world performance:** evaluate the final model once on the test set for an honest estimate.
+- **Understand mistakes:** analyse the errors to see where and why the model fails.
 
 **Purpose:** Train candidates, tune them fairly, and measure how well they will generalise.
 
