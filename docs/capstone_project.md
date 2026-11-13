@@ -282,8 +282,8 @@ EDA helps you to:
 **Feature engineering** is the process of creating, transforming and selecting features (the input variables a model learns from) so that the signal in the raw data is easier for a model to find. It builds on the findings from EDA and cleaning. For example, a passenger's title can be pulled out of their name, and two family columns can be combined into one family size. New features should be checked, because a feature that looks useful does not always improve the model.
 
 Feature engineering helps you to:
-- **Improve accuracy:** choosing the right features helps the model learn better, leading to more accurate predictions.
-- **Reduce overfitting:** using fewer, more important features helps the model avoid memorising the data and perform better on new data.
+- **Improve accuracy:** choosing the right features can help the model learn better, leading to more accurate predictions.
+- **Reduce overfitting:** using fewer, more informative features helps the model avoid memorising the data and perform better on new data.
 - **Boost interpretability:** well-chosen features make it easier to understand how the model makes its predictions.
 - **Enhance efficiency:** focusing on key features speeds up the model's training and prediction, saving time and resources.
 
