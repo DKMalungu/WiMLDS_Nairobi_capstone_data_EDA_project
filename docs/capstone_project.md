@@ -218,6 +218,8 @@ EDA helps you to:
 
 ## 4. Data Cleaning and Preprocessing
 
+**Data cleaning** is the process of finding and fixing problems in raw data so that it is accurate, consistent and ready for analysis and modelling. It comes after EDA, which shows what is wrong, and before feature engineering and modelling. This follows the principle of **garbage in, garbage out (GIGO)**: errors, gaps and inconsistencies in the data carry through into the model and its results, however good the algorithm is.
+
 **Purpose:** Turn raw data into a consistent, model-ready dataset without distorting the information it contains.
 
 **Activities**
