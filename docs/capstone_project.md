@@ -339,6 +339,14 @@ Feature engineering helps you to:
 
 ## 6. Choose a Modeling Approach
 
+**Choosing a modelling approach** is the step where you decide which type of model suits the problem and how you will test it fairly, before you train anything. The task type from Step 1 (classification, regression, clustering or time series) narrows the candidate algorithms. You then set a simple baseline and a validation plan, so that every later result has something honest to be compared against.
+
+Choosing an approach helps you to:
+- **Match the model to the task:** use algorithms built for your type of target, instead of trying them at random.
+- **Set a baseline:** know what a model that does almost nothing scores, so you can tell whether a complex model actually adds value.
+- **Estimate performance honestly:** split the data and pick a validation method so that scores reflect how the model will do on new data.
+- **Keep results reproducible:** fix random seeds so that you and others get the same numbers.
+
 **Purpose:** Match the technique to the problem, and set up an evaluation that gives honest estimates.
 
 **Activities**
