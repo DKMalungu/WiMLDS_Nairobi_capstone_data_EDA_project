@@ -151,6 +151,15 @@ flowchart TD
 
 ## 3. Exploratory Data Analysis (EDA)
 
+**Exploratory Data Analysis (EDA)** is the step where you explore, summarise and visualise the data before applying any machine learning or statistical model. It shows what the data looks like and whether it can be trusted.
+
+EDA helps you to:
+- **Understand the structure:** how many rows and columns there are, what each column means and which data types it holds.
+- **Detect patterns:** trends, groupings and shapes of distributions that hint at what drives the target.
+- **Identify anomalies:** missing values, outliers and impossible or inconsistent entries.
+- **Test assumptions:** check whether the data meets the conditions a method needs, such as normality, balance between classes or independence.
+- **Check relationships:** see how variables relate to each other and to the target, for example through correlations, group comparisons and cross-tabulations.
+
 **Purpose:** Build an accurate mental model of the data before you change or model it.
 
 **Activities**
