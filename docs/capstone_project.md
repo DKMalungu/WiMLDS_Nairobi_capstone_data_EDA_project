@@ -238,9 +238,9 @@ EDA helps you to:
 - Split the data before fitting any imputer, encoder or scaler.
 
 **Methods**
-- Missing data mechanisms (choose the approach accordingly):
+- Missing data mechanisms:
   - **MCAR (Missing Completely At Random):** missingness is unrelated to any variable, so the remaining data is still unbiased.
-  - **MAR (Missing At Random):** missingness depends on other observed variables, so it can be modelled from them (for example, age missing more often for one passenger class).
+  - **MAR (Missing At Random):** missingness depends on other observed variables, so it can be modelled from them.
   - **MNAR (Missing Not At Random):** missingness depends on the missing value itself, so it needs careful handling such as a missing indicator or domain knowledge.
 - Imputation:
   - **Mean/median/mode:** fill with the column's average (numeric), middle value (numeric, robust to outliers) or most frequent value (categorical).
@@ -278,6 +278,8 @@ EDA helps you to:
 ---
 
 ## 5. Feature Engineering
+
+**Feature engineering** is the process of creating, transforming and selecting features (the input variables a model learns from) so that the signal in the raw data is easier for a model to find. It builds on the findings from EDA and cleaning. For example, a passenger's title can be pulled out of their name, and two family columns can be combined into one family size. New features should be checked, because a feature that looks useful does not always improve the model.
 
 **Purpose:** Give the model signals it cannot easily discover on its own, and remove noise.
 
