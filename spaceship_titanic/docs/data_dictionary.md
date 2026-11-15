@@ -11,13 +11,13 @@
 
 | File | Rows | Columns | Description |
 |---|---|---|---|
-| `data/train.csv` | 8693 | 14 | Training data, including the target `Transported`. |
-| `data/test.csv` | 4277 | 13 | Test data, without the target. |
-| `data/sample_submission.csv` | | | Example of the submission format. |
+| `data/raw/train.csv` | 8693 | 14 | Training data, including the target `Transported`. |
+| `data/raw/test.csv` | 4277 | 13 | Test data, without the target. |
+| `data/raw/sample_submission.csv` | | | Example of the submission format. |
 
 ## Columns
 
-Types and missing counts are taken from `data/train.csv`.
+Types and missing counts are taken from `data/raw/train.csv`.
 
 | Column | Role | Type | Meaning | Missing in train |
 |---|---|---|---|---|

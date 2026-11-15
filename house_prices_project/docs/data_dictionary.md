@@ -11,13 +11,13 @@
 
 | File | Rows | Columns | Description |
 |---|---|---|---|
-| `data/train.csv` | 1460 | 81 | Training data, including the target `SalePrice`. |
-| `data/test.csv` | 1459 | 80 | Test data, without the target. |
-| `data/sample_submission.csv` | | | Example of the submission format. |
+| `data/raw/train.csv` | 1460 | 81 | Training data, including the target `SalePrice`. |
+| `data/raw/test.csv` | 1459 | 80 | Test data, without the target. |
+| `data/raw/sample_submission.csv` | | | Example of the submission format. |
 
 ## Columns
 
-Types and missing counts are taken from `data/train.csv`.
+Types and missing counts are taken from `data/raw/train.csv`.
 
 > **Note on missing values:** for many columns (for example `Alley`, `PoolQC`, `Fence`, `FireplaceQu` and the garage and basement columns) the value `NA` means the house **does not have that feature**, not that the value is unknown. These are read in as missing values. The full list of category codes is in [`data/data_description.txt`](../data/data_description.txt).
 

@@ -11,13 +11,13 @@
 
 | File | Rows | Columns | Description |
 |---|---|---|---|
-| `data/train.csv` | 891 | 12 | Training data, including the target `Survived`. |
-| `data/test.csv` | 418 | 11 | Test data, without the target. |
-| `data/gender_submission.csv` | | | Example of the submission format. |
+| `data/raw/train.csv` | 891 | 12 | Training data, including the target `Survived`. |
+| `data/raw/test.csv` | 418 | 11 | Test data, without the target. |
+| `data/raw/gender_submission.csv` | | | Example of the submission format. |
 
 ## Columns
 
-Types and missing counts are taken from `data/train.csv`.
+Types and missing counts are taken from `data/raw/train.csv`.
 
 | Column | Role | Type | Meaning | Missing in train |
 |---|---|---|---|---|

@@ -33,25 +33,34 @@ Predict whether a passenger survived the sinking of the Titanic, using passenger
 
 ```
 titanic_project/
-├── README.md
-├── titanic_notebook.ipynb
-├── submission.csv              # predictions for the Kaggle test set
 ├── data/
-│   ├── train.csv
-│   ├── test.csv
-│   └── gender_submission.csv
-└── docs/
-    ├── project_brief.md
-    ├── data_dictionary.md
-    ├── report_outline.md
-    ├── presentation_outline.md
-    ├── qa_cheatsheet.md
-    └── reflection.md
+│   ├── raw/                    # original Kaggle files, never edited
+│   │   ├── train.csv
+│   │   ├── test.csv
+│   │   └── gender_submission.csv
+│   └── processed/
+│       └── submission.csv      # predictions for the Kaggle test set
+├── notebooks/
+│   └── titanic_notebook.ipynb
+├── src/                        # reusable code moved out of the notebook
+├── tests/                      # data and pipeline tests
+├── reports/
+│   └── figures/                # saved charts for the report
+├── docs/
+│   ├── project_brief.md
+│   ├── data_dictionary.md
+│   ├── report_outline.md
+│   ├── presentation_outline.md
+│   ├── qa_cheatsheet.md
+│   └── reflection.md
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
 ## Setup
 
-From the repository root:
+From the project folder:
 
 ```bash
 python3 -m venv venv
@@ -61,9 +70,9 @@ pip install -r requirements.txt
 
 ## How to run
 
-1. Open `titanic_notebook.ipynb` in VS Code or Jupyter.
+1. Open `notebooks/titanic_notebook.ipynb` in VS Code or Jupyter.
 2. Select the `venv` kernel.
-3. Run all cells from top to bottom. It takes under a minute and rewrites `submission.csv`.
+3. Run all cells from top to bottom. It takes under a minute and rewrites `data/processed/submission.csv`.
 
 Results are reproducible: the random seed is fixed at 42.
 
