@@ -151,14 +151,23 @@ flowchart TD
 
 ## 3. Exploratory Data Analysis (EDA)
 
+**Exploratory Data Analysis (EDA)** is the step where you explore, summarise and visualise the data before applying any machine learning or statistical model. It shows what the data looks like and whether it can be trusted.
+
+EDA helps you to:
+- **Understand the structure:** how many rows and columns there are, what each column means and which data types it holds.
+- **Detect patterns:** trends, groupings and shapes of distributions that hint at what drives the target.
+- **Identify anomalies:** missing values, outliers and impossible or inconsistent entries.
+- **Test assumptions:** check whether the data meets the conditions a method needs, such as normality, balance between classes or independence.
+- **Check relationships:** see how variables relate to each other and to the target, for example through correlations, group comparisons and cross-tabulations.
+
 **Purpose:** Build an accurate mental model of the data before you change or model it.
 
 **Activities**
 - Inspect shape, column types, memory use, and a sample of rows.
 - Summarise missing values, duplicates, and impossible values.
-- Univariate analysis: examine one variable at a time to understand its distribution, central tendency (mean, median, mode), spread, skewness, outliers and category frequencies.
-- Bivariate analysis: examine the relationship between two variables, typically each feature against the target, to see whether and how strongly they are associated.
-- Multivariate analysis: examine three or more variables together to uncover interactions, correlations and redundancy between features, and how combinations of features relate to the target.
+- **Univariate analysis** studies one variable at a time to understand its distribution, centre, spread and outliers, or the frequency of each category.
+- **Bivariate analysis** examines the relationship between two variables, typically a feature and the target, to see whether and how strongly they are associated.
+- **Multivariate analysis** studies three or more variables together to uncover interactions, correlations and redundancy between features, and how combinations of features relate to the target.
 - Record every finding and question in the notebook as markdown, not just plots.
 
 **Methods**
@@ -209,6 +218,10 @@ flowchart TD
 
 ## 4. Data Cleaning and Preprocessing
 
+**Data cleaning** is the process of finding and fixing problems in raw data so that it is accurate, consistent and ready for analysis and modelling. It comes after EDA, which shows what is wrong, and before feature engineering and modelling. This follows the principle of **garbage in, garbage out (GIGO)**: errors, gaps and inconsistencies in the data carry through into the model and its results, however good the algorithm is.
+
+**Data preprocessing** is the wider step that includes cleaning and then transforms the cleaned data into the form a model can learn from, for example by encoding categories as numbers and scaling numeric values to comparable ranges. Cleaning fixes what is wrong with the data, while preprocessing reshapes it for the chosen model. Both are learned from the training data only and applied unchanged to the test data, so that no information leaks from the test set.
+
 **Purpose:** Turn raw data into a consistent, model-ready dataset without distorting the information it contains.
 
 **Activities**
@@ -225,9 +238,9 @@ flowchart TD
 - Split the data before fitting any imputer, encoder or scaler.
 
 **Methods**
-- Missing data mechanisms (choose the approach accordingly):
+- Missing data mechanisms:
   - **MCAR (Missing Completely At Random):** missingness is unrelated to any variable, so the remaining data is still unbiased.
-  - **MAR (Missing At Random):** missingness depends on other observed variables, so it can be modelled from them (for example, age missing more often for one passenger class).
+  - **MAR (Missing At Random):** missingness depends on other observed variables, so it can be modelled from them.
   - **MNAR (Missing Not At Random):** missingness depends on the missing value itself, so it needs careful handling such as a missing indicator or domain knowledge.
 - Imputation:
   - **Mean/median/mode:** fill with the column's average (numeric), middle value (numeric, robust to outliers) or most frequent value (categorical).
@@ -265,6 +278,14 @@ flowchart TD
 ---
 
 ## 5. Feature Engineering
+
+**Feature engineering** is the process of creating, transforming and selecting features (the input variables a model learns from) so that the signal in the raw data is easier for a model to find. It builds on the findings from EDA and cleaning. For example, a passenger's title can be pulled out of their name, and two family columns can be combined into one family size. New features should be checked, because a feature that looks useful does not always improve the model.
+
+Feature engineering helps you to:
+- **Improve accuracy:** choosing the right features can help the model learn better, leading to more accurate predictions.
+- **Reduce overfitting:** using fewer, more informative features helps the model avoid memorising the data and perform better on new data.
+- **Boost interpretability:** well-chosen features make it easier to understand how the model makes its predictions.
+- **Enhance efficiency:** focusing on key features speeds up the model's training and prediction, saving time and resources.
 
 **Purpose:** Give the model signals it cannot easily discover on its own, and remove noise.
 
@@ -318,6 +339,14 @@ flowchart TD
 
 ## 6. Choose a Modeling Approach
 
+**Choosing a modelling approach** is the step where you decide which type of model suits the problem and how you will test it fairly, before you train anything. The task type from Step 1 (classification, regression, clustering or time series) narrows the candidate algorithms. You then set a simple baseline and a validation plan, so that every later result has something honest to be compared against.
+
+Choosing an approach helps you to:
+- **Match the model to the task:** use algorithms built for your type of target, instead of trying them at random.
+- **Set a baseline:** know what a model that does almost nothing scores, so you can tell whether a complex model actually adds value.
+- **Estimate performance honestly:** split the data and pick a validation method so that scores reflect how the model will do on new data.
+- **Keep results reproducible:** fix random seeds so that you and others get the same numbers.
+
 **Purpose:** Match the technique to the problem, and set up an evaluation that gives honest estimates.
 
 **Activities**
@@ -353,7 +382,7 @@ flowchart TD
 - Baselines:
   - **Majority class:** always predict the most common class.
   - **Mean prediction:** always predict the average value.
-  - **Simple rule:** use a basic rule of thumb, such as "predict survival for every woman".
+  - **Simple rule:** use a basic rule of thumb.
 - Splitting:
   - **Hold-out split:** set aside a fixed share of the data for testing, such as 80/20.
   - **Stratified split:** keep the class proportions the same in each part, for imbalanced classes.
@@ -381,6 +410,15 @@ flowchart TD
 
 ## 7. Model Training and Evaluation
 
+**Model training and evaluation** is the step where you fit the candidate models to the training data, tune them, and measure how well they will perform on data they have not seen. Every candidate goes through the same preprocessing and the same validation, so the scores can be compared fairly with the baseline from Step 6. The held-out test set is used once, at the end, for the final chosen model.
+
+Training and evaluation helps you to:
+- **Compare models fairly:** use cross-validation so that each candidate is scored in the same way.
+- **Tune hyperparameters:** adjust the model's settings within cross-validation, so tuning does not leak information from the test set.
+- **Diagnose overfitting and underfitting:** compare training and validation scores to see whether the model memorises the data or is too simple.
+- **Estimate real-world performance:** evaluate the final model once on the test set for an honest estimate.
+- **Understand mistakes:** analyse the errors to see where and why the model fails.
+
 **Purpose:** Train candidates, tune them fairly, and measure how well they will generalise.
 
 **Activities**
@@ -405,7 +443,7 @@ flowchart TD
   - **R² (regression):** share of the variation the model explains.
   - **MAPE (regression):** average error as a percentage.
   - **Silhouette score / Davies-Bouldin index (clustering):** how well separated and compact the clusters are.
-- Hyperparameter tuning (always within cross-validation):
+- Hyperparameter tuning
   - **Grid search:** try every combination in a defined set of values.
   - **Randomised search:** try random combinations, which is faster over large ranges.
   - **Bayesian optimisation:** use earlier results to choose the next values to try.
@@ -553,13 +591,13 @@ flowchart TD
   ```
   project/
   ├── data/raw/  data/processed/
-  ├── notebooks/        # numbered: 01_eda, 02_cleaning, 03_modeling
-  ├── src/              # reusable functions and pipelines
+  ├── notebooks/
+  ├── src/
   ├── tests/
   ├── reports/figures/
   ├── docs/
   ├── README.md
-  ├── requirements.txt  (or pyproject.toml / environment.yml)
+  ├── requirements.txt 
   └── .gitignore
   ```
 - Environment:
