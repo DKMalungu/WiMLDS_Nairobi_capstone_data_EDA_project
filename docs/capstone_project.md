@@ -443,7 +443,7 @@ Training and evaluation helps you to:
   - **R² (regression):** share of the variation the model explains.
   - **MAPE (regression):** average error as a percentage.
   - **Silhouette score / Davies-Bouldin index (clustering):** how well separated and compact the clusters are.
-- Hyperparameter tuning (always within cross-validation):
+- Hyperparameter tuning
   - **Grid search:** try every combination in a defined set of values.
   - **Randomised search:** try random combinations, which is faster over large ranges.
   - **Bayesian optimisation:** use earlier results to choose the next values to try.
@@ -591,13 +591,13 @@ Training and evaluation helps you to:
   ```
   project/
   ├── data/raw/  data/processed/
-  ├── notebooks/        # numbered: 01_eda, 02_cleaning, 03_modeling
-  ├── src/              # reusable functions and pipelines
+  ├── notebooks/
+  ├── src/
   ├── tests/
   ├── reports/figures/
   ├── docs/
   ├── README.md
-  ├── requirements.txt  (or pyproject.toml / environment.yml)
+  ├── requirements.txt 
   └── .gitignore
   ```
 - Environment:
