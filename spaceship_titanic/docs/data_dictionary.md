@@ -5,7 +5,6 @@
 - **Origin:** Kaggle 'Spaceship Titanic' competition (synthetic data).
 - **Link:** <https://www.kaggle.com/competitions/spaceship-titanic>
 - **Licence:** provided under the Kaggle competition rules. Check the competition's Rules page before sharing the data elsewhere.
-- **Downloaded:** _TODO: date_
 
 ## Files
 

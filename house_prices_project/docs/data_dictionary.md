@@ -5,7 +5,6 @@
 - **Origin:** Kaggle 'House Prices - Advanced Regression Techniques' competition, based on the Ames Housing dataset compiled by Dean De Cock.
 - **Link:** <https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques>
 - **Licence:** provided under the Kaggle competition rules. Check the competition's Rules page before sharing the data elsewhere.
-- **Downloaded:** _TODO: date_
 
 ## Files
 

@@ -5,7 +5,6 @@
 - **Origin:** Kaggle 'Titanic - Machine Learning from Disaster' competition.
 - **Link:** <https://www.kaggle.com/competitions/titanic>
 - **Licence:** provided under the Kaggle competition rules. Check the competition's Rules page before sharing the data elsewhere.
-- **Downloaded:** _TODO: date_
 
 ## Files
 
